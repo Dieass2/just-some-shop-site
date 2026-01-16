@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketPlace - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>MarketPlace</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/" class="active">Главная</a></li>
+                    <li><a href="/add-product.html">Добавить товар</a></li>
+                    <li><a href="/profile.html">Профиль</a></li>
+                    <li id="auth-links">
+                        <!-- Будет заполнено JavaScript -->
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Найдите всё, что вам нужно</h2>
+            <p>Тысячи товаров от продавцов по всей стране</p>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Поиск товаров...">
+                <button id="searchButton">Найти</button>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="categories">
+            <h2>Популярные категории</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="electronics">
+                    <h3>Электроника</h3>
+                    <p>Смартфоны, ноутбуки и гаджеты</p>
+                </div>
+                <div class="category-card" data-category="clothing">
+                    <h3>Одежда</h3>
+                    <p>Модная одежда и аксессуары</p>
+                </div>
+                <div class="category-card" data-category="home">
+                    <h3>Дом и сад</h3>
+                    <p>Мебель, декор и товары для дома</p>
+                </div>
+                <div class="category-card" data-category="sports">
+                    <h3>Спорт</h3>
+                    <p>Спортивные товары и инвентарь</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <h2>Популярные товары</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Товары будут загружаться динамически -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 MarketPlace. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

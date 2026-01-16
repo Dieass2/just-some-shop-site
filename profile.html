@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketPlace - Профиль</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>MarketPlace</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/add-product.html">Добавить товар</a></li>
+                    <li><a href="/profile.html" class="active">Профиль</a></li>
+                    <li id="auth-links">
+                        <!-- Будет заполнено JavaScript -->
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="container">
+        <div class="profile-header" id="profileHeader">
+            <div class="loading">Загрузка профиля...</div>
+            <button id="refreshProfile" class="btn btn-secondary">🔄 Обновить</button>
+        </div>
+        
+        
+        
+        
+        
+        <div class="profile-products">
+            <h2>Мои товары</h2>
+            <div class="products-grid" id="userProductsGrid">
+                <div class="loading">Загрузка ваших товаров...</div>
+            </div>
+        </div>
+    </main>
+    
+    <div class="profile-header">
+        <h1>Обратная связь</h1>
+        <input class="search-container" type="text" id="messageInput" placeholder="Введите сообщение">
+        <button class="btn" onclick="sendMessage()">Отправить</button>
+        <div id="status"></div><br>
+    </div>
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 MarketPlace. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
